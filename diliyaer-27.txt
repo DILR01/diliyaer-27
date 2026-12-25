@@ -1,0 +1,5 @@
+Name: diliyaer (Di Li Ya Er Ainiwaer / 迪力亚尔·艾尼瓦尔)
+Student ID: 20221113527
+Class: 2022 Linux Network Server Advanced Management - 2026 Fall (2022级Linux网络服务器高级管理-2026秋季)
+Major: Linux Network Server Administration 2026 (Linux网络服务器高级管理 2026)
+File: diliyaer-27.txt
